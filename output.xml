@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.13.7 on win32)" generated="2026-12-24T12:37:01.794905" rpa="false" schemaversion="5">
+<suite id="s1" name="Saucedemo Tests" source="E:\Testing\Task_19\TestCases\saucedemo_tests.robot">
+<test id="s1-t1" name="Verify Login Functionality" line="8">
+<kw name="Open Application" owner="keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:02.152664" level="INFO">Opening browser 'Chrome' to base url 'https://robotsparebinindustries.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-24T12:37:02.152397" elapsed="4.599815"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-12-24T12:37:06.752925" elapsed="0.038876"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-24T12:37:06.792395" elapsed="0.048709"/>
+</kw>
+<status status="PASS" start="2026-12-24T12:37:02.151447" elapsed="4.690281"/>
+</kw>
+<kw name="Login" owner="keywords">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:06.846166" level="INFO">Typing text 'maria' into text field 'id=username'.</msg>
+<arg>id=username</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-24T12:37:06.844766" elapsed="0.209453"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:07.055572" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2026-12-24T12:37:07.125771" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>id=password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-24T12:37:07.054760" elapsed="0.215527"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:07.271653" level="INFO">Clicking button 'xpath=//form//button[@type='submit']'.</msg>
+<arg>xpath=//form//button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-24T12:37:07.270976" elapsed="0.181477"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-12-24T12:37:10.454845" level="INFO">Slept 3 seconds.</msg>
+<arg>3s</arg>
+<doc>Pauses execution for the given time.</doc>
+<status status="PASS" start="2026-12-24T12:37:07.452961" elapsed="3.002362"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:10.551797" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="login_result.png"&gt;&lt;img src="login_result.png" width="800px"&gt;&lt;/a&gt;</msg>
+<arg>login_result.png</arg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.456288" elapsed="0.096237"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-12-24T12:37:10.554874" level="INFO">Current URL: https://robotsparebinindustries.com/</msg>
+<arg>Current URL: ${URL}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.553477" elapsed="0.001733"/>
+</kw>
+<status status="PASS" start="2026-12-24T12:37:06.843156" elapsed="3.712464"/>
+</kw>
+<kw name="Verify Login" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//*[@id="firstname"]</arg>
+<arg>timeout=20s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.558417" elapsed="0.047142"/>
+</kw>
+<kw name="Page Should Contain Element" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:10.621266" level="INFO">Current page contains element 'id=firstname'.</msg>
+<arg>id=firstname</arg>
+<doc>Verifies that element ``locator`` is found on the current page.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.606126" elapsed="0.015413"/>
+</kw>
+<status status="PASS" start="2026-12-24T12:37:10.556961" elapsed="0.064858"/>
+</kw>
+<kw name="Logout" owner="keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=logout</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.623877" elapsed="0.029358"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-12-24T12:37:10.654409" level="INFO">Clicking button 'id=logout'.</msg>
+<arg>id=logout</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.653730" elapsed="0.129505"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=username</arg>
+<arg>timeout=15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-12-24T12:37:10.783725" elapsed="2.404860"/>
+</kw>
+<status status="PASS" start="2026-12-24T12:37:10.622907" elapsed="2.566014"/>
+</kw>
+<doc>Verify successful login and logout</doc>
+<status status="PASS" start="2026-12-24T12:37:02.150509" elapsed="11.039307"/>
+</test>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-12-24T12:37:13.192562" elapsed="2.483668"/>
+</kw>
+<status status="PASS" start="2026-12-24T12:37:01.797839" elapsed="13.878553"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Saucedemo Tests" id="s1" pass="1" fail="0" skip="0">Saucedemo Tests</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
